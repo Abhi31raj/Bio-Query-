@@ -226,6 +226,7 @@ canvas {
 
 /* Responsive */
 @media (max-width: 1024px) {
+
   .controls-panel,
   .legend,
   .info-panel {

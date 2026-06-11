@@ -26,7 +26,7 @@ interface VisualizationModalProps {
 
 export default function SequenceVisualizationModal({ data, description, isOpen, onClose }: VisualizationModalProps) {
   const [activeTab, setActiveTab] = useState<"3d" | "chart" | "description">("3d")
-  const [isFullscreen, setIsFullscreen] = useState(false)
+  const [isFullscreen, setIsFullscreen] = useState(true)
   const [helixView, setHelixView] = useState<"single" | "double">("double")
   const [dnaSequence, setDnaSequence] = useState(data?.sequence || "")
   const containerRef = useRef(null)
@@ -54,7 +54,7 @@ export default function SequenceVisualizationModal({ data, description, isOpen, 
       setDnaSequence(data.sequence || "")
       setActiveTab("3d")
       setHelixView("double")
-      setIsFullscreen(false)
+      setIsFullscreen(true)
       console.log("[v0] Modal opened with data:", {
         name: data.sequence_name,
         length: data.sequence?.length || 0,

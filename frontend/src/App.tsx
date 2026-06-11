@@ -12,7 +12,7 @@ import AdminDashboard from "./pages/AdminDashboard"
 import Contact from "./pages/Contact"
 import DNAVisualization from "./pages/DNAVisualization"
 import LoadingScreen from "./components/LoadingScreen"
-import "./App.css"
+
 
 function App() {
   const [isLoading, setIsLoading] = useState(true)

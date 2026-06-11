@@ -9,6 +9,8 @@ out/
 
 # production
 build
+dist
+*.timestamp-*.mjs
 
 # debug
 npm-debug.log*
